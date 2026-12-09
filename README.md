@@ -13,7 +13,7 @@
 ### 👨‍💻 About Me
 I’m an **Artificial Intelligence & Data Science** undergraduate at **VPKBIET, Baramati (SPPU)** who enjoys taking ideas from raw architecture to deployed production apps. Whether it's designing real-time full-stack platforms, containerizing microservices on Linux, or building domain-specific NLP and IoT pipelines, I focus on writing clean, scalable systems.
 
-- 🔭 **Featured Build:** [**PairUp v2**](https://jitendrabaravkar.online) — a hackathon teammate-matching web platform
+- 🔭 **Featured Build:** [**PairUp v2**](https://pairup-4jra.onrender.com) — a hackathon teammate-matching web platform
 - 🌾 **Applied AI & Hardware:** Built **KRUSHIAI** (real-time soil NPK monitoring via RS485 sensors) & a **Marathi NLP** linguistic dataset scraper
 - ⚡ **Problem Solving:** Regular competitive programmer on LeetCode & Codeforces (`C++` / `Python`)
 - 🎯 **Looking For:** Full-Stack or Backend SDE Internships
